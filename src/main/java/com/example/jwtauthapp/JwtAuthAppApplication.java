@@ -1,4 +1,4 @@
-package com.example.jwt_auth_app;
+package com.example.jwtauthapp;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
